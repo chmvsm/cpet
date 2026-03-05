@@ -1,8 +1,7 @@
 {
   "name": "cpet",
   "version": "0.1.0",
-  "private": true,
-  "homepage": "https://<chmvsm>.github.io/cpet/",
+  "homepage": "https://chmvsm.github.io/cpet/",
   "dependencies": {
     "@testing-library/dom": "^10.4.1",
     "@testing-library/jest-dom": "^6.9.1",
